@@ -55,6 +55,16 @@ Karachi, Pakistan.
 
 <img src="./assets/circuit-divider.svg" width="100%"/>
 
+## APIs & Data Integration
+
+<p align="center">
+  <img src="https://img.shields.io/badge/python--dotenv-3776AB?style=for-the-badge&labelColor=222222" title="python-dotenv" alt="python-dotenv"/>
+  <img src="https://img.shields.io/badge/OpenWeather-EB6E4B?style=for-the-badge&labelColor=222222" title="OpenWeather API" alt="OpenWeather"/>
+  <img src="https://img.shields.io/badge/Open--Meteo-4A90D9?style=for-the-badge&labelColor=222222" title="Open-Meteo API" alt="Open-Meteo"/>
+</p>
+
+<img src="./assets/circuit-divider.svg" width="100%"/>
+
 ## Databases & Caching
 
 <p align="center">
